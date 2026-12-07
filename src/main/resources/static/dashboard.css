@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #F8F0E9;
+    color: #633B46;
+}
+
+.navbar {
+    background: #633B46;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 25px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navbar a.active {
+    color: #F0C9CE;
+    font-weight: 600;
+}
+
+.container {
+    width: 86%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.welcome {
+    margin: 45px 0 30px;
+    padding: 40px;
+    border-radius: 18px;
+    background: linear-gradient(120deg, #633B46, #A66C7A);
+    color: white;
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.welcome h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.search-section {
+    background: #FFF9F6;
+    padding: 22px;
+    border: 1px solid #E8CDD0;
+    border-radius: 15px;
+    display: grid;
+    grid-template-columns: 2fr 1.3fr 1.2fr auto;
+    gap: 12px;
+}
+
+.search-section input,
+.search-section select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #E8CDD0;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    background: white;
+    color: #633B46;
+    outline: none;
+}
+
+.search-section input:focus,
+.search-section select:focus {
+    border-color: #A66C7A;
+}
+
+.search-section button {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #633B46;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+}
+
+.search-section button:hover {
+    background: #A66C7A;
+}
+
+.jobs-section {
+    padding: 45px 0;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 28px;
+}
+
+.section-heading p {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+#jobCount {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.job-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.job-card {
+    background: #FFF9F6;
+    border: 1px solid #E8CDD0;
+    border-radius: 14px;
+    padding: 24px;
+    transition: 0.2s;
+}
+
+.job-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(99, 59, 70, 0.10);
+}
+
+.job-card h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.company {
+    color: #A66C7A;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.job-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 18px 0;
+}
+
+.job-details span {
+    background: #F3E3E2;
+    padding: 7px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.description {
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.apply-button {
+    background: #633B46;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+}
+
+.apply-button:hover {
+    background: #A66C7A;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 35px;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #633B46;
+    color: white;
+    font-size: 12px;
+}
+
+@media (max-width: 850px) {
+    .search-section {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .job-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        gap: 15px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .welcome {
+        padding: 28px;
+    }
+
+    .welcome h1 {
+        font-size: 27px;
+    }
+
+    .search-section {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        gap: 10px;
+        flex-direction: column;
+    }
+}

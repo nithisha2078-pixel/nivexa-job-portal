@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Dashboard | Nivexa Technologies</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<header class="navbar">
+    <h2 class="logo">Nivexa Technologies</h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html" class="active">Jobs</a>
+        <a href="login.html">Logout</a>
+        <a href="my-applications.html">My Applications</a>
+        <a href="admin.html">Admin</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <div>
+            <p class="eyebrow">CAREER OPPORTUNITIES</p>
+            <h1>Find your next opportunity</h1>
+            <p>Explore jobs that match your skills and interests.</p>
+        </div>
+    </section>
+
+    <section class="search-section">
+        <input type="text" id="searchInput"
+               placeholder="Search job title or company">
+
+        <input type="text" id="locationInput"
+               placeholder="Enter location">
+
+        <select id="typeFilter">
+            <option value="">All Job Types</option>
+            <option value="Full Time">Full Time</option>
+            <option value="Part Time">Part Time</option>
+            <option value="Internship">Internship</option>
+        </select>
+
+        <button id="searchButton">Search Jobs</button>
+    </section>
+
+    <section class="jobs-section">
+        <div class="section-heading">
+            <div>
+                <h2>Available Jobs</h2>
+                <p>Explore opportunities and take the next step.</p>
+            </div>
+            <span id="jobCount">0 jobs found</span>
+        </div>
+
+        <div id="jobList" class="job-grid"></div>
+
+        <p id="emptyMessage" class="empty-message" hidden>
+            No jobs found. Try another search.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Nivexa Technologies. All rights reserved.</p>
+</footer>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

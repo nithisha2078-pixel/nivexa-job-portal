@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F8F0E9;
+    color: #633B46;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #633B46;
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: #F8F0E9 !important;
+}
+
+.navbar .nav-link {
+    color: #F8F0E9 !important;
+    font-weight: 500;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #D9A6AD !important;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #F8F0E9, #D9A6AD);
+    padding: 100px 20px;
+    text-align: center;
+    color: #633B46;
+}
+
+.hero h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 48px;
+    font-weight: 600;
+    color: #633B46;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #633B46;
+    margin-bottom: 28px;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #A66C7A;
+    border: 1px solid #A66C7A;
+    color: white;
+    padding: 11px 25px;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #633B46;
+    border-color: #633B46;
+    transform: translateY(-2px);
+}
+
+.btn-outline-primary {
+    color: #633B46;
+    border: 1px solid #A66C7A;
+    border-radius: 30px;
+    padding: 11px 25px;
+}
+
+.btn-outline-primary:hover {
+    background-color: #633B46;
+    color: white;
+}
+
+/* Section Headings */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Fredoka', sans-serif;
+    color: #633B46;
+    font-weight: 600;
+}
+
+section {
+    padding: 70px 20px;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 34px;
+}
+
+/* Features Section */
+.features {
+    background-color: #FFF9F6;
+}
+
+.feature-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E8CDD0;
+    border-radius: 16px;
+    padding: 30px 20px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 5px 18px rgba(99, 59, 70, 0.07);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(99, 59, 70, 0.13);
+}
+
+.feature-card h3 {
+    margin: 15px 0;
+    font-size: 23px;
+}
+
+.feature-card p {
+    color: #765963;
+    font-size: 14px;
+}
+
+/* Jobs Section */
+.jobs {
+    background-color: #F3E3E2;
+}
+
+.job-placeholder {
+    background-color: #FFF9F6;
+    border: 1px solid #E8CDD0;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.job-placeholder:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(99, 59, 70, 0.10);
+}
+
+.job-placeholder h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.job-placeholder p {
+    color: #765963;
+}
+
+/* Links */
+a {
+    color: #A66C7A;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #633B46;
+}
+
+/* Footer */
+footer {
+    background-color: #633B46;
+    color: #F8F0E9;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h2,
+footer h3,
+footer h4 {
+    color: #F8F0E9;
+    font-family: 'Fredoka', sans-serif;
+}
+
+footer p {
+    color: #E8CDD0;
+    margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 50px 15px;
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+}

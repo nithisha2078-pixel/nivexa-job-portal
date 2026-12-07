@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Nivexa Technologies</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #F8F0E9;
+            color: #633B46;
+            padding: 25px;
+        }
+        h1 { text-align: center; }
+        .card {
+            background: white;
+            padding: 18px;
+            margin: 15px auto;
+            max-width: 750px;
+            border-radius: 12px;
+        }
+        button, select {
+            padding: 9px;
+            margin: 5px;
+        }
+        button {
+            background: #633B46;
+            color: white;
+            border: 0;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+<h1>Admin Dashboard</h1>
+<div id="applicationList">Loading applications...</div>
+
+<script>
+    const list = document.getElementById("applicationList");
+
+    async function loadApplications() {
+        try {
+            const response = await fetch(
+                "http://localhost:8080/api/applications/all"
+            );
+
+            if (!response.ok) throw new Error("Unable to load applications");
+
+            const applications = await response.json();
+            list.innerHTML = "";
+
+            applications.forEach(app => {
+                const card = document.createElement("div");
+                card.className = "card";
+
+                const title = document.createElement("h3");
+                title.textContent = "Application #" + app.id;
+
+                const details = document.createElement("p");
+                details.textContent =
+                    "Name: " + (app.fullName || "Not available") +
+                    " | User ID: " + app.userId +
+                    " | Job ID: " + app.jobId;
+
+                const current = document.createElement("p");
+                current.textContent = "Current Status: " + app.applicationStatus;
+
+                const select = document.createElement("select");
+                ["APPLIED", "UNDER REVIEW", "SELECTED", "REJECTED"].forEach(value => {
+                    const option = document.createElement("option");
+                    option.value = value;
+                    option.textContent = value;
+                    if (value === app.applicationStatus) option.selected = true;
+                    select.appendChild(option);
+                });
+
+                const button = document.createElement("button");
+                button.textContent = "Update Status";
+                button.addEventListener("click", async () => {
+                    try {
+                        const result = await fetch(
+                            `http://localhost:8080/api/applications/update-status/${app.id}?status=${encodeURIComponent(select.value)}`,
+                            { method: "PUT" }
+                        );
+
+                        const message = await result.text();
+                        if (!result.ok || !message.toLowerCase().includes("successfully")) {
+                            throw new Error(message);
+                        }
+
+                        alert("Application status updated!");
+                        loadApplications();
+                    } catch (error) {
+                        alert("Error: " + error.message);
+                    }
+                });
+
+                card.append(title, details, current, select, button);
+                list.appendChild(card);
+            });
+
+            if (applications.length === 0) {
+                list.textContent = "No applications found.";
+            }
+        } catch (error) {
+            list.textContent = "Error: " + error.message;
+        }
+    }
+
+    loadApplications();
+</script>
+</body>
+</html>

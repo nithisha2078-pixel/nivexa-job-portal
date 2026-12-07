@@ -1,0 +1,240 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F8F0E9;
+    color: #633B46;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #633B46;
+    color: #FFFFFF;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 27px;
+    color: #FFFFFF;
+}
+
+.navbar nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+.navbar nav a:hover {
+    color: #D9A6AD;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1050px;
+    margin: 45px auto;
+}
+
+/* PAGE HEADING */
+.page-heading {
+    margin-bottom: 28px;
+}
+
+.page-heading .eyebrow {
+    font-size: 14px;
+    letter-spacing: 1.5px;
+    color: #A66C7A;
+    font-weight: 500;
+}
+
+.page-heading h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 42px;
+    color: #633B46;
+    margin: 8px 0;
+}
+
+.page-heading > p:last-child {
+    font-size: 17px;
+    color: #633B46;
+}
+
+/* APPLICATION CARD */
+.application-card {
+    background-color: #FFF9F6;
+    padding: 35px;
+    border: 1px solid #E8CDD0;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(99, 59, 70, 0.08);
+}
+
+.application-card h2 {
+    font-family: 'Fredoka', sans-serif;
+    color: #633B46;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+/* FORM GRID */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px 28px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    color: #633B46;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+/* INPUTS */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #E8CDD0;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    color: #633B46;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #A66C7A;
+    box-shadow: 0 0 0 3px rgba(166, 108, 122, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.form-group small {
+    color: #8B6870;
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+/* RESUME */
+.form-group input[type="file"] {
+    background-color: #FFFFFF;
+    cursor: pointer;
+}
+
+/* DIVIDER */
+.divider {
+    height: 1px;
+    background-color: #E8CDD0;
+    margin: 28px 0;
+}
+
+/* CHECKBOX */
+.form-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 22px 0;
+}
+
+.form-check input {
+    width: 17px;
+    height: 17px;
+    accent-color: #633B46;
+}
+
+.form-check label {
+    font-size: 13px;
+    color: #633B46;
+}
+
+/* SUBMIT BUTTON */
+.submit-button {
+    width: 100%;
+    padding: 15px;
+    background-color: #633B46;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #A66C7A;
+}
+
+/* MESSAGE */
+#applicationMessage {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+/* FOOTER */
+footer {
+    background-color: #633B46;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 22px;
+    margin-top: 45px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar nav a {
+        margin: 0 8px;
+    }
+
+    .container {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    .application-card {
+        padding: 22px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .page-heading h1 {
+        font-size: 32px;
+    }
+}
